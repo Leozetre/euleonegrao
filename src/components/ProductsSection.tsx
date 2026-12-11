@@ -93,16 +93,8 @@ const products: ProductCardProps[] = [
     title: "Minimal Academy",
     subtitle: "Comunidade de Gestão de Tráfego Pago, grupo de networking, calls semanais e muito mais",
     icon: <LogoImage src={minimalAcademyLogo} alt="Minimal Academy" fallback={<Package size={24} className="text-primary" />} />,
-    href: "https://minimalacademy.vercel.app/",
+    href: "https://minimalacademy.com.br/",
     trackName: "minimal_academy",
-    accentColor: "#00A98F",
-  },
-  {
-    title: "Minimal CORE.os",
-    subtitle: "Ferramenta prática com estratégias aplicáveis para gestores de tráfego",
-    icon: <LogoImage src={minimalCoreLogo} alt="MinimalCore.os" fallback={<Zap size={24} className="text-primary" />} />,
-    href: "https://minimalcore.vercel.app/",
-    trackName: "minimal_core",
     accentColor: "#00A98F",
   },
 ];

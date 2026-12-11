@@ -43,43 +43,6 @@ interface NicheTab {
 // ── Data ────────────────────────────────────────────────────────────
 const tabs: NicheTab[] = [
   {
-    id: "imobiliario",
-    label: "Imobiliário",
-    icon: <Building2 size={14} />,
-    cases: [
-      {
-        id: "imobiliario-virada",
-        badge: "Virada",
-        headline: "Virada em 1 ano: vendas e VGV",
-        context: "Captação, qualificação e rotina comercial.",
-        bullets: [
-          "Começou do zero no digital",
-          "Oferta + criativos + funil de atendimento",
-          "Consistência em oportunidades e vendas",
-        ],
-        ctaLabel: "Quero estruturar meu funil",
-        whatsappUrl:
-          "https://wa.me/5512997289339?text=Ol%C3%A1!%20Vi%20o%20case%20imobili%C3%A1rio%20(virada%20em%201%20ano).%20Pode%20me%20ajudar%3F",
-        screenshotUrl: caseImobiliarioVirada,
-      },
-      {
-        id: "imobiliario-corretora",
-        badge: "Confiança",
-        headline: "Corretora: confiança recuperada e venda de alto ticket",
-        context: "8+ meses de parceria • captação + atendimento",
-        bullets: [
-          "Veio com trauma de más agências e sem confiança no digital",
-          "Ajuste de posicionamento, criativos e rotina de WhatsApp",
-          "Venda de chácara acima de R$ 2M durante a parceria",
-        ],
-        ctaLabel: "Quero estruturar meu funil",
-        whatsappUrl:
-          "https://wa.me/5512997289339?text=Ol%C3%A1!%20Vi%20o%20case%20da%20corretora%20(alto%20ticket).%20Pode%20me%20ajudar%3F",
-        screenshotUrl: caseImobiliarioCorretora,
-      },
-    ],
-  },
-  {
     id: "odonto",
     label: "Odonto",
     icon: <Smile size={14} strokeWidth={2} />,
@@ -131,58 +94,6 @@ const tabs: NicheTab[] = [
       },
     ],
   },
-  {
-    id: "negocios-locais",
-    label: "Negócios Locais",
-    icon: <Store size={14} />,
-    cases: [
-      {
-        id: "negocios-cosmeticos",
-        badge: "Beleza • 2+ anos",
-        headline: "Loja de cosméticos: muitos leads com investimento enxuto",
-        context: "Captação constante para produtos de beleza — parceria há 2+ anos.",
-        bullets: [
-          "Alto volume de leads no período (demanda recorrente)",
-          "Investimento baixo por lead e foco em eficiência",
-          "Retorno escalado com rotina de criativos + campanhas",
-        ],
-        ctaLabel: "Quero escalar minha loja de beleza",
-        whatsappUrl:
-          "https://wa.me/5512997289339?text=Ol%C3%A1!%20Vi%20o%20case%20da%20loja%20de%20cosm%C3%A9ticos.%20Pode%20me%20ajudar%3F",
-        screenshotUrl: caseVarejoCrescimento,
-      },
-      {
-        id: "negocios-toldos",
-        badge: "Indústria",
-        headline: "Fábrica de toldos: demanda local com consistência",
-        context: "A gente aparece pra quem já está procurando por toldos e orçamento.",
-        bullets: [
-          "224 leads gerados no período",
-          "Tráfego de intenção (quem precisa, chama)",
-          "Custo baixo por lead + rotina de WhatsApp e follow-up",
-        ],
-        ctaLabel: "Quero atrair clientes locais",
-        whatsappUrl:
-          "https://wa.me/5512997289339?text=Ol%C3%A1!%20Vi%20o%20case%20da%20f%C3%A1brica%20de%20toldos.%20Pode%20me%20ajudar%3F",
-        screenshotUrl: caseToldos,
-      },
-      {
-        id: "negocios-solar",
-        badge: "Energia Solar",
-        headline: "Energia solar: leads qualificados com processo",
-        context: "Captamos demanda com filtro e trabalhamos o lead até virar proposta.",
-        bullets: [
-          "306 leads gerados no período",
-          "Qualificação pra reduzir curioso e aumentar fechamento",
-          "Custo baixo por lead com criativos alinhados à região",
-        ],
-        ctaLabel: "Quero leads mais qualificados",
-        whatsappUrl:
-          "https://wa.me/5512997289339?text=Ol%C3%A1!%20Vi%20o%20case%20de%20energia%20solar.%20Pode%20me%20ajudar%3F",
-        screenshotUrl: caseEnergiaSolar,
-      },
-    ],
-  },
 ];
 
 const segmentColors: Record<string, string> = {
@@ -193,7 +104,7 @@ const segmentColors: Record<string, string> = {
 
 // ── Component ───────────────────────────────────────────────────────
 const NicheCases = () => {
-  const [activeTab, setActiveTab] = useState("imobiliario");
+  const [activeTab, setActiveTab] = useState("odonto");
   // True accordion: always exactly one expanded (first by default)
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [showAll, setShowAll] = useState(false);

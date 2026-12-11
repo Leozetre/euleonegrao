@@ -12,8 +12,7 @@ const SectionReveal = ({ children, className, id }: SectionRevealProps) => {
     <motion.div
       id={id}
       initial={{ opacity: 0, y: 12 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-40px" }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4, ease: "easeOut" }}
       className={className}
     >

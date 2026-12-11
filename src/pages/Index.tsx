@@ -1,63 +1,54 @@
 import { useEffect } from "react";
-import AnimatedBackground from "@/components/AnimatedBackground";
-import StickyProfile from "@/components/StickyProfile";
-import DesktopNav from "@/components/DesktopNav";
-import NicheCases from "@/components/NicheCases";
-import ProductsSection from "@/components/ProductsSection";
+import { ArrowRight } from "lucide-react";
+import { trackPageView, handleTrackedClick } from "@/lib/tracking";
+import SocialIcons from "@/components/SocialIcons";
 import Footer from "@/components/Footer";
-import PartnerTools from "@/components/PartnerTools";
-import ThemeToggle from "@/components/ThemeToggle";
-import HeroCTA from "@/components/HeroCTA";
-import SectionReveal from "@/components/SectionReveal";
-import FloatingCTAs from "@/components/FloatingCTAs";
-import { trackPageView } from "@/lib/tracking";
+import profileImg from "@/assets/profile.jpg";
+
+const MM_WHATSAPP = "https://wa.me/5512997289339?text=Ol%C3%A1!%20Tenho%20interesse%20na%20assessoria%20de%20marketing%20da%20Minimal.%20Pode%20me%20ajudar%3F";
+const ACADEMY_URL = "https://minimalacademy.com.br/";
 
 const Index = () => {
-  const isLovableDomain = typeof window !== "undefined" && window.location.hostname.includes("lovable.app");
-
-  useEffect(() => {
-    trackPageView();
-  }, []);
+  useEffect(() => { trackPageView(); }, []);
 
   return (
-    <>
-      <AnimatedBackground />
-      <ThemeToggle />
-      <FloatingCTAs />
+    <main className="min-h-screen">
+      <div className="hub-wrap">
+        <img src={profileImg} alt="Léo Negrão" className="hub-photo" />
+        <h1 className="hub-name">Léo Negrão</h1>
+        <p className="hub-bio">Estrategista de tráfego pago e fundador do ecossistema Minimal.</p>
 
-      <div className={`min-h-screen px-4 py-8 lg:py-12 lg:pb-12 ${isLovableDomain ? "pb-36" : "pb-24"}`}>
-        <div className="mx-auto max-w-7xl lg:flex lg:gap-10 xl:gap-14">
-          {/* Left column — sticky on desktop */}
-          <aside className="lg:w-[320px] xl:w-[340px] lg:shrink-0 lg:sticky lg:top-8 lg:self-start lg:max-h-[calc(100vh-4rem)] lg:overflow-y-auto scrollbar-hide">
-            <div className="hidden lg:block">
-              <StickyProfile />
-            </div>
-            <div className="lg:hidden">
-              <HeroCTA />
-            </div>
-          </aside>
+        <div className="hub-socials"><SocialIcons /></div>
 
-          {/* Right column — scrollable content */}
-          <main className="flex-1 max-w-[560px] md:max-w-none mt-6 lg:mt-0 mx-auto lg:mx-0">
-            <DesktopNav />
+        <div className="hub-links">
+          <button
+            type="button"
+            onClick={() => handleTrackedClick(MM_WHATSAPP, "minimal_marketing", "primary")}
+            className="hub-link hub-link--primary"
+          >
+            <span className="t">
+              <b>Minimal Marketing</b>
+              <span>Marketing e tráfego pra encher sua agenda</span>
+            </span>
+            <ArrowRight size={20} className="arr" />
+          </button>
 
-            {/* Cases por nicho — prova social imediata */}
-            <SectionReveal id="cases">
-              <NicheCases />
-            </SectionReveal>
-
-            {/* Ecossistema Minimal — para gestores de tráfego */}
-            <SectionReveal id="produtos">
-              <ProductsSection />
-            </SectionReveal>
-
-            <PartnerTools />
-
-            <Footer />
-          </main>
+          <button
+            type="button"
+            onClick={() => handleTrackedClick(ACADEMY_URL, "minimal_academy", "primary")}
+            className="hub-link hub-link--ghost"
+          >
+            <span className="t">
+              <b>Minimal Academy</b>
+              <span>Comunidade de gestão de tráfego pago</span>
+            </span>
+            <ArrowRight size={20} className="arr" />
+          </button>
         </div>
+
+        <div className="hub-foot"><Footer /></div>
       </div>
-    </>
+    </main>
   );
 };
 
