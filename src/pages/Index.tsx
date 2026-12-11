@@ -16,7 +16,15 @@ const Index = () => {
       <div className="hub-wrap">
         <img src={profileImg} alt="Léo Negrão" className="hub-photo" />
         <h1 className="hub-name">Léo Negrão</h1>
-        <p className="hub-bio">Estrategista de tráfego pago e fundador do ecossistema Minimal.</p>
+        <p className="hub-bio">
+          Estrategista de tráfego pago. Transformo anúncio em agenda cheia de cliente certo —
+          e formo gestores no ecossistema Minimal.
+        </p>
+        <div className="hub-proof">
+          <span><b>+85</b> clientes</span><span className="d" />
+          <span><b>+R$5M</b> gerenciado</span><span className="d" />
+          <span><b>+3 anos</b> no digital</span>
+        </div>
 
         <div className="hub-socials"><SocialIcons /></div>
 
@@ -44,6 +52,15 @@ const Index = () => {
             </span>
             <ArrowRight size={20} className="arr" />
           </button>
+        </div>
+
+        <div className="hub-results">
+          <p className="lbl">Resultados reais de clientes</p>
+          <ul>
+            <li><span className="ck">✓</span>Dentista: do zero à própria clínica em 4 meses</li>
+            <li><span className="ck">✓</span>Clínica odonto: agenda cheia com custo por paciente baixo</li>
+            <li><span className="ck">✓</span>Corretora: venda de alto ticket (+R$2M) na parceria</li>
+          </ul>
         </div>
 
         <div className="hub-foot"><Footer /></div>
