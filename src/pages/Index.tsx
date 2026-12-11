@@ -55,12 +55,17 @@ const Index = () => {
         </div>
 
         <div className="hub-results">
-          <p className="lbl">Resultados reais de clientes</p>
-          <ul>
-            <li><span className="ck">✓</span>Dentista: do zero à própria clínica em 4 meses</li>
-            <li><span className="ck">✓</span>Clínica odonto: agenda cheia com custo por paciente baixo</li>
-            <li><span className="ck">✓</span>Corretora: venda de alto ticket (+R$2M) na parceria</li>
-          </ul>
+          <p className="lbl">Resultados reais</p>
+          <p className="hub-res-text">
+            Agenda cheia e mais vendas com tráfego que traz o cliente certo. Não é caso isolado —
+            é <span className="em">método repetido, cliente após cliente</span>, em vários segmentos.
+          </p>
+          <div className="hub-segs">
+            <span>Clínicas</span>
+            <span>Odonto</span>
+            <span>Imobiliário</span>
+            <span>Negócios locais</span>
+          </div>
         </div>
 
         <div className="hub-foot"><Footer /></div>

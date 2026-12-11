@@ -118,3 +118,9 @@
 .hub-results ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .hub-results li { display: flex; gap: 11px; align-items: flex-start; text-align: left; font-family: var(--font-serif); font-size: 15px; line-height: 1.4; color: hsl(var(--foreground)); }
 .hub-results li .ck { flex-shrink: 0; width: 18px; height: 18px; border-radius: 50%; background: hsl(var(--primary)); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 800; margin-top: 2px; }
+
+/* resultados — forma geral (não casos isolados) */
+.hub-res-text { font-family: var(--font-serif); font-size: 15.5px; line-height: 1.55; color: hsl(var(--foreground)); text-align: center; max-width: 38ch; margin: 0 auto 16px; }
+.hub-res-text .em { color: hsl(var(--primary)); font-weight: 700; }
+.hub-segs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.hub-segs span { font-family: var(--font-sans); font-size: 12px; font-weight: 600; color: hsl(var(--primary)); border: 1px solid hsl(var(--primary) / 0.28); background: hsl(var(--primary) / 0.06); border-radius: 999px; padding: 6px 13px; }
